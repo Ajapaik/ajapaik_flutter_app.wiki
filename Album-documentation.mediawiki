@@ -1,0 +1,98 @@
+Ajapaik Flutter applications transport format is GeoJSON with project specific properties. The basic idea is that the data files could be rendered and edited outside Flutter App too. Album could be simple static geojson file. 
+
+== Documentation ==
+* [https://en.wikipedia.org/wiki/GeoJSON GeoJSON] (Wikipedia)
+* [https://en.wikipedia.org/wiki/JSON-LD JSON-LD] (Wikipedia)
+* [https://geojson.org/geojson-ld/ geojson-ld] 
+
+== URL-parameters ==
+App will add following URL-parameters to the request
+
+* latitude, longitude : WGS84 latitude and longitude when location tracking is enabled
+* search : search key
+* limit : 100
+* orderby : ( "'''distance'''", "alphabetical" )
+* language : target language of the content
+
+Server side may or may not to respect the parameters given. If the target geojson is static file then parameters are static.
+
+== GeoJSON response ==
+Currently only supported structure is
+
+* List
+** FeatureCollection 
+*** Features 
+**** Feature 1
+**** Feature 2
+**** Feature 3
+...
+
+; Notes
+* only single FeatureCollection is allowed
+* only "point" type geometries with single coordinate pair are allowed
+
+; Example
+* https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php
+
+<pre>
+[
+    {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        49.84180109,
+                        24.03141477
+                    ]
+                },
+                "properties": {
+                    "id": 150256,
+                    "name": "Lw\u00f3w.Panorama miasta",
+                    "description": "",
+                    "date": "before 1924",
+                    "author": "M. M\u00fcnz",
+                    "source_url": "https:\/\/commons.wikimedia.org\/wiki\/File:Lw%C3%B3w.Panorama_miasta.jpg",
+                    "source_label": "Wikimedia Commons 56886006",
+                    "favorites": false,
+                    "rephotos": 2,
+                    "thumbnail": "https:\/\/ajapaik.ee\/photo-thumb\/150256\/1024\/",
+                    "distance": 0.006113014245952291
+                }
+            },
+            ...
+        ]
+    }
+]
+</pre>
+
+=== Feature ===
+==== Properties ====
+* '''id''' Unique id inside album
+** TBD: Should id be unique URI which would be pointing to the item?
+* '''name''' : Item name in requested language.
+* '''description''' : Item description in requested language.
+* '''source_url''' : more info link url
+* '''source_label''' : more info link text
+* '''thumbnail''' : thumbnail image for the item
+* '''image''' : highres image for the item (OPTIONAL)
+* '''distance''': server side generated distance to the feature
+** TBD: calculate this in client ?
+
+; Metadata for the album features
+* '''favorites''' : Number of favorites in album
+* '''rephotos''' : Number of rephotos in album
+* '''geojson''' : Url for loading album content 
+
+; Metadata for the non-album (=photo) features
+* '''date''' : Item date as string in requested language. 
+* '''author''': Author name as string in requested language.
+
+; Misc
+* '''licence_url''' : 
+** Do we need licence info for albums?
+* '''licence_text''' :
+** Do we need licence info for albums?
+
