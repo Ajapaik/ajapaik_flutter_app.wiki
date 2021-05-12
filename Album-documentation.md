@@ -1,4 +1,4 @@
-Ajapaik Flutter applications transport format is GeoJSON with project specific properties.  
+Ajapaik Flutter applications transport format is GeoJSON with project-specific properties.  
 
 ![Flowchart](http://www.plantuml.com/plantuml/png/NO-n3i8m34JtVCN94o3r5w0VmCQ864BhqbH9ZE9KYB_7XQLqEjjtUYUtMdsfSufkTzYZQOwW2qVkAfv59bDosmEMq5byZmVBf9B9_Q_uKaPv8GOrm6h6gY1KJkJ20FBnFgSJeOwS7InpVRFUjYKSbNzk5ZDrWNO-SV7cvJuChZMnLpu0)
 
@@ -9,7 +9,7 @@ Ajapaik Flutter applications transport format is GeoJSON with project specific p
 * https://geojson.org/geojson-ld
 
 # URL-parameters 
-App will add following URL-parameters to the request
+The app will add the following URL parameters to the request
 
 * latitude, longitude : WGS84 latitude and longitude when location tracking is enabled
 * search : search key
@@ -17,10 +17,10 @@ App will add following URL-parameters to the request
 * orderby : ( "'''distance'''", "alphabetical" )
 * language : target language of the content
 
-Server side may or may not to respect the parameters given. If the target geojson is static file then parameters are static.
+The Server-side may or may not respect the parameters given. If the target geojson is a static file then parameters are static.
 
 # GeoJSON response 
-Currently only supported structure is
+Currently, the only supported structure is
 
 <pre>
  * List
