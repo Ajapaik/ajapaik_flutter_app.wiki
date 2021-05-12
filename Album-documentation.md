@@ -4,9 +4,9 @@ Ajapaik Flutter applications transport format is GeoJSON with project specific p
 
 
 # Documentation
-* [https://en.wikipedia.org/wiki/GeoJSON GeoJSON] (Wikipedia)
-* [https://en.wikipedia.org/wiki/JSON-LD JSON-LD] (Wikipedia)
-* [https://geojson.org/geojson-ld/ geojson-ld] 
+* https://en.wikipedia.org/wiki/GeoJSON
+* https://en.wikipedia.org/wiki/JSON-LD
+* https://geojson.org/geojson-ld
 
 # URL-parameters 
 App will add following URL-parameters to the request
@@ -22,13 +22,14 @@ Server side may or may not to respect the parameters given. If the target geojso
 # GeoJSON response 
 Currently only supported structure is
 
-* List
-** FeatureCollection 
-*** Features 
-**** Feature 1
-**** Feature 2
-**** Feature 3
-...
+<pre>
+ * List
+ ** FeatureCollection 
+ *** Features 
+ **** Feature 1
+ **** Feature 2
+ **** Feature 3
+</pre>
 
 **Notes**
 * only single FeatureCollection is allowed
