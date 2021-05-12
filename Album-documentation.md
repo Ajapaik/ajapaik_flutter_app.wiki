@@ -1,4 +1,4 @@
-Ajapaik Flutter applications transport format is GeoJSON with project specific properties. The basic idea is that the data files could be rendered and edited outside Flutter App too. Album could be simple static geojson file. 
+Ajapaik Flutter applications transport format is GeoJSON with project specific properties.  
 
 ![Flowchart](http://www.plantuml.com/plantuml/png/NO-n3i8m34JtVCN94o3r5w0VmCQ864BhqbH9ZE9KYB_7XQLqEjjtUYUtMdsfSufkTzYZQOwW2qVkAfv59bDosmEMq5byZmVBf9B9_Q_uKaPv8GOrm6h6gY1KJkJ20FBnFgSJeOwS7InpVRFUjYKSbNzk5ZDrWNO-SV7cvJuChZMnLpu0)
 
