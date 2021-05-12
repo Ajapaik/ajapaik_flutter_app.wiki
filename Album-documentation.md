@@ -1,11 +1,14 @@
 Ajapaik Flutter applications transport format is GeoJSON with project specific properties. The basic idea is that the data files could be rendered and edited outside Flutter App too. Album could be simple static geojson file. 
 
-== Documentation ==
+![Flowchart](http://www.plantuml.com/plantuml/png/NO-n3i8m34JtVCN94o3r5w0VmCQ864BhqbH9ZE9KYB_7XQLqEjjtUYUtMdsfSufkTzYZQOwW2qVkAfv59bDosmEMq5byZmVBf9B9_Q_uKaPv8GOrm6h6gY1KJkJ20FBnFgSJeOwS7InpVRFUjYKSbNzk5ZDrWNO-SV7cvJuChZMnLpu0)
+
+
+# Documentation
 * [https://en.wikipedia.org/wiki/GeoJSON GeoJSON] (Wikipedia)
 * [https://en.wikipedia.org/wiki/JSON-LD JSON-LD] (Wikipedia)
 * [https://geojson.org/geojson-ld/ geojson-ld] 
 
-== URL-parameters ==
+# URL-parameters 
 App will add following URL-parameters to the request
 
 * latitude, longitude : WGS84 latitude and longitude when location tracking is enabled
@@ -16,7 +19,7 @@ App will add following URL-parameters to the request
 
 Server side may or may not to respect the parameters given. If the target geojson is static file then parameters are static.
 
-== GeoJSON response ==
+# GeoJSON response 
 Currently only supported structure is
 
 * List
@@ -27,11 +30,11 @@ Currently only supported structure is
 **** Feature 3
 ...
 
-; Notes
+**Notes**
 * only single FeatureCollection is allowed
 * only "point" type geometries with single coordinate pair are allowed
 
-; Example
+**Example**
 * https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php
 
 <pre>
@@ -62,37 +65,61 @@ Currently only supported structure is
                     "distance": 0.006113014245952291
                 }
             },
+            {
+                "type": "Feature",
+                "geometry": {
+                    "type": "Point",
+                    "coordinates": [
+                        "59.436832239",
+                        "24.789470767"
+                    ]
+                },
+                "properties": {
+                    "id": "http:\/\/www.wikidata.org\/entity\/Q25516670",
+                    "name": "Noortepargi kivi",
+                    "description": "kaitsealune r\u00e4ndrahn Tallinnas",
+                    "date": "",
+                    "author": "",
+                    "source_url": "http:\/\/www.wikidata.org\/entity\/Q25516670",
+                    "source_label": "Wikidata",
+                    "favorites": "",
+                    "rephotos": 0,
+                    "thumbnail": "https:\/\/upload.wikimedia.org\/wikipedia\/commons\/thumb\/8\/82\/Lastepargi_kivi.JPG\/640px-Lastepargi_kivi.JPG",
+                    "distance": 2.0296966859364636,
+                    "geojson": "https:\/\/fiwiki-tools.toolforge.org\/api\/wikidataitem.php?qid=Q25516670"
+                }
+            },
             ...
         ]
     }
 ]
 </pre>
 
-=== Feature ===
-==== Properties ====
-* '''id''' Unique id inside album
+## Feature 
+### Properties 
+* **id**: Unique id inside album
 ** TBD: Should id be unique URI which would be pointing to the item?
-* '''name''' : Item name in requested language.
-* '''description''' : Item description in requested language.
-* '''source_url''' : more info link url
-* '''source_label''' : more info link text
-* '''thumbnail''' : thumbnail image for the item
-* '''image''' : highres image for the item (OPTIONAL)
-* '''distance''': server side generated distance to the feature
+* **name** : Item name in requested language.
+* **description** : Item description in requested language.
+* **source_url** : more info link url
+* **source_label** : more info link text
+* **thumbnail** : thumbnail image for the item
+* **image** : highres image for the item (OPTIONAL)
+* **distance**: server side generated distance to the feature
 ** TBD: calculate this in client ?
 
-; Metadata for the album features
-* '''favorites''' : Number of favorites in album
-* '''rephotos''' : Number of rephotos in album
-* '''geojson''' : Url for loading album content 
+**Metadata for the album features**
+* **favorites** : Number of favorites in album
+* **rephotos** : Number of rephotos in album
+* **geojson** : Url for loading album content 
 
-; Metadata for the non-album (=photo) features
-* '''date''' : Item date as string in requested language. 
-* '''author''': Author name as string in requested language.
+**Metadata for the non-album (=photo) features**
+* **date** : Item date as string in requested language. 
+* **author**: Author name as string in requested language.
 
-; Misc
-* '''licence_url''' : 
+**Misc**
+* **licence_url** : 
 ** Do we need licence info for albums?
-* '''licence_text''' :
+* **licence_text** :
 ** Do we need licence info for albums?
 
