@@ -4,7 +4,7 @@ package "PlantUML Repository" {
     [Gitlab]
     [Github]
     [Github Gist]
-    [1234]
+    [foo]
 }
 
 [PlantUMLRenderServlet] --> [Gitlab]
