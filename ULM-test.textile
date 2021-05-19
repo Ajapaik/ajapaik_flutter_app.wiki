@@ -4,7 +4,7 @@ package "PlantUML Repository" {
     [Gitlab]
     [Github]
     [Github Gist]
-    [中文仓库]
+    [Yksi]
 }
 
 [PlantUMLRenderServlet] --> [Gitlab]
