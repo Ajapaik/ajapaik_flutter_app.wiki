@@ -1,4 +1,6 @@
 Subpages 
 * [[Album documentation]]
-* [[ULM-test]]
-* [[UML-test2]]
+
+plantuml.com examples
+* [[ULM-test]] (UML source code)
+* [[UML-test2]] (Rendered image)
