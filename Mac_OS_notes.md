@@ -13,7 +13,7 @@ Diskspace requirements
 * Apple menu > System Preferences, click Security & Privacy, then click General.
 * https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
 
-3.) Flutter not found error: Add Flutter to path 
+3.) Flutter not found error: Add Flutter to path in .zshrc
 * export PATH=$PATH:/Users/zache/development/flutter/bin 
 
 4.) Cocoapods not found / cannot installed
@@ -23,6 +23,8 @@ Diskspace requirements
 5.) Using Android support in macOS
 * Install latest JDK
 * Install Android Studio
+* Install Flutter sdk
+** Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 
 6. ) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
