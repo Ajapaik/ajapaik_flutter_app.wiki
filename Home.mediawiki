@@ -1,5 +1,6 @@
 Subpages 
 * [[Album documentation]]
+* [[Mac_OS_notes]]
 
 plantuml.com examples
 * [[ULM-test]] (UML source code)
