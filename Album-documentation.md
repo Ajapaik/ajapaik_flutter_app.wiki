@@ -37,9 +37,9 @@ Currently, the only supported structure is
 
 **Example**
 * https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php
-Source code
-** https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php.txt
-** https://fiwiki-tools.toolforge.org/api/common.php.txt
+***Source code***
+* https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php.txt
+* https://fiwiki-tools.toolforge.org/api/common.php.txt
 <pre>
 [
     {
