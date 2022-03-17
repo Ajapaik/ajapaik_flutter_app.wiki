@@ -40,6 +40,7 @@ Currently, the only supported structure is
 
 ***Source code***
 * https://fiwiki-tools.toolforge.org/api/ajapaiknearest.php.txt
+* https://fiwiki-tools.toolforge.org/api/finna.php.txt
 * https://fiwiki-tools.toolforge.org/api/common.php.txt
 <pre>
 [
