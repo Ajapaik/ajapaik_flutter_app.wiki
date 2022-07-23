@@ -18,24 +18,40 @@ repeat while (selected item is) is (album) not (photo)
 repeat :PhotoView;
 repeat
 
-
-:historical photo;
 split
+:historical photo;
 :Fullscreen image viewer;
 detach
 split again;
-if (rephoto count) then (>0) 
+if (number of rephotos) then (>0) 
+:number of rephotos;
 :RephotoViewer;
 detach
+else (0)
+end
 endif
 
 split again;
-:infotext;
+: Take photo button;
+
 split again;
 if (coordinates) then (yes) 
-:Show inline map;
-:View fullscreen map;
+if (toggle inline map) then (yes)
+:inline map;
+:fullscreen map;
 detach
+else (no)
+:infotext;
+
+
+
+detach
+endif
+
+else (no)
+:infotext;
+detach
+
 endif
 end split
 
