@@ -1,16 +1,64 @@
 @startuml
+start
 
-package “PlantUML Repository” {
-[Gitlab]
-[Github]
-[Github Gist]
-[bar]
-}
+repeat
+repeat :AlbumList;
 
-[PlantUMLRenderServlet] —> [Gitlab]
-[PlantUMLRenderServlet] —> [Github]
-[PlantUMLRenderServlet] —> [Github Gist]
+ 
+label Albumlist
+backward :ProjectList;
+repeat while (Select project?) is (yes) not (no)
 
-HTTP <— [PlantUMLRenderServlet]
+repeat : Load Album;
+backward : filter ;
+repeat while (item selected?) is (no) not (yes)
+
+repeat while (selected item is) is (album) not (photo) 
+
+repeat :PhotoView;
+repeat
+if (coordinates) then (yes) 
+:Show inline map;
+:View fullscreen map;
+detach
+endif
+
+if (rephoto count) then (>0) 
+:RephotoViewer;
+detach
+endif
+
+repeat : Camera;
+:repohoto overlay;
+split
+  :flip;
+split again
+  :change scale;
+split again
+  :change transparency;
+split again
+  :Take photo;
+end split;
+
+repeat while (preview) is (take photo again)
+
+repeat while (save photo) is (return to photoview) not (save photo) 
+
+:Upload;
+
+split
+:Gallery;
+split again
+:Share;
+split again
+:Wikimedia Commons;
+split again
+:Ajapaik;
+end split
+
+repeat while (return to Photoview)
+
+
+
 
 @enduml
