@@ -1,31 +1,87 @@
 @startuml
+
+
+
 start
 
-repeat
+partition #lightGreen main.dart { 
+:Main;
+split
+:InitDeeplinks;
+:Oauth login handler;
+detach
+split again
+:InitLocalization;
+partition #lightblue localization.dart { 
+:localizaton;
+}
+detach
+split again
+:GetMaterialApp();
+end split
+
+}
+
+partition #lightGreen albumlist.dart { 
+label albumlist
 repeat :AlbumList;
 
- 
-label Albumlist
-backward :ProjectList;
-repeat while (Select project?) is (yes) not (no)
+:buttons/gestures;
+split
+partition #lightblue projectlist.dart { 
 
-repeat : Load Album;
-backward : filter ;
-repeat while (item selected?) is (no) not (yes)
+:Projectlist;
+}
+:AlbumList;
+detach
+split again
+partition #lightblue localfileselect.dart { 
 
+:pick own photo from gallery;
+}
+:Camera;
+detach
+
+
+split again
+partition #lightblue login.dart { 
+:login;
+}
+detach
+split again
+:toggle visibility;
+detach
+split again
+repeat :refresh;
+:pull-down-refresh;
+:search;
+:location update;
+:load geojson album;
+repeat while (selected item) is (none)
+end split
 repeat while (selected item is) is (album) not (photo) 
+}
 
-repeat :PhotoView;
+
+
+repeat 
 repeat
-
+partition #lightGreen photoview.dart { 
+:PhotoView;
 split
 :historical photo;
+:onclick;
+partition #lightblue fullscreenimageview.dart { 
 :Fullscreen image viewer;
+}
 detach
 split again;
 if (number of rephotos) then (>0) 
 :number of rephotos;
+:onclick;
+partition #lightblue RephotoCompareView.dart { 
 :RephotoViewer;
+}
 detach
 else (0)
 end
@@ -37,26 +93,27 @@ split again;
 split again;
 if (coordinates) then (yes) 
 if (toggle inline map) then (yes)
+partition #lightblue map.dart { 
 :inline map;
+:onclick;
 :fullscreen map;
 detach
+}
 else (no)
 :infotext;
-
-
-
 detach
 endif
 
 else (no)
 :infotext;
 detach
-
 endif
 end split
+}
 
-
-repeat : Camera;
+repeat 
+partition #lightGreen camera.dart { 
+:Camera;
 split
 :historical photo overlay;
 detach
@@ -75,13 +132,16 @@ split again
   :transparency;
   detach
 split again
-  :Take photo;
+  :take photo;
 end split;
 end split;
+}
+
 repeat while (preview) is (take photo again)
 
 repeat while (save photo) is (return to photoview) not (save photo) 
 
+partition #lightGreen upload.dart { 
 :Upload;
 
 split
@@ -93,7 +153,7 @@ split again
 split again
 :Ajapaik;
 end split
-
+}
 repeat while (return to Photoview)
 
 
