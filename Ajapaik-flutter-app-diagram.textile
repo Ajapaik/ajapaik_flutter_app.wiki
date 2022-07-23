@@ -17,29 +17,51 @@ repeat while (selected item is) is (album) not (photo)
 
 repeat :PhotoView;
 repeat
-if (coordinates) then (yes) 
-:Show inline map;
-:View fullscreen map;
-detach
-endif
 
+
+:historical photo;
+split
+:Fullscreen image viewer;
+detach
+split again;
 if (rephoto count) then (>0) 
 :RephotoViewer;
 detach
 endif
 
+split again;
+:infotext;
+split again;
+if (coordinates) then (yes) 
+:Show inline map;
+:View fullscreen map;
+detach
+endif
+end split
+
+
 repeat : Camera;
-:repohoto overlay;
+split
+:historical photo overlay;
+detach
+split again
+:camera stream;
+detach
+split again
+:buttons/gestures;
 split
   :flip;
+  detach
 split again
-  :change scale;
+  : scale;
+  detach
 split again
-  :change transparency;
+  :transparency;
+  detach
 split again
   :Take photo;
 end split;
-
+end split;
 repeat while (preview) is (take photo again)
 
 repeat while (save photo) is (return to photoview) not (save photo) 
