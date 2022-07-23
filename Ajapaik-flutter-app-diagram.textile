@@ -18,6 +18,11 @@ partition #lightblue localization.dart {
 detach
 split again
 :GetMaterialApp();
+
+partition #lightblue getxnavigation.dart { 
+getxnavigation
+}
+
 end split
 
 }
