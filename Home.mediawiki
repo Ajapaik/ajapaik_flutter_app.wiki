@@ -3,10 +3,10 @@ Subpages
 * [[Mac_OS_notes]]
 
 plantuml.com examples
-* [[ULM-test]] (UML source code)
+* [[UML-test]] (UML source code)
 * [[UML-test2]] (Rendered image)
 
 
 Ajapaik flutter app (workflow)
-* [[Ajapaik flutter app ULM]]
-* [[Ajapaik flutter app rendered ULM]]
+* [[Ajapaik flutter app diagram]]
+* [[Ajapaik flutter app rendered diagram]]
