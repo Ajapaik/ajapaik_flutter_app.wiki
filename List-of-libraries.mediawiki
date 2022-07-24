@@ -176,17 +176,6 @@
 | <!-- Licence  -->| Apache-2-0
 | <!-- Source -->  | [https://github.com/jifalops/dart-latlong github]
 |-
-|[https://pub.dev/packages/location location]
-| <!-- Android --> | X
-| <!-- iOS -->     | X
-| <!-- Web -->     | X
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    | X
-| <!-- Publisher-->| bernos.dev
-| <!-- Licence  -->| MIT
-| <!-- Source -->  | [https://github.com/Lyokone/flutterlocation github] 
-|-
 |[https://pub.dev/packages/path_provider path_provider]
 | <!-- Android --> | X
 | <!-- iOS -->     | X
@@ -197,17 +186,6 @@
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| BSD-3-Clause
 | <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/path_provider/path_provider github]
-|-
-|[https://pub.dev/packages/provider provider]
-| <!-- Android --> | X
-| <!-- iOS -->     | X
-| <!-- Web -->     | X
-| <!-- Linux -->   | X
-| <!-- Windows --> | X
-| <!-- OS X -->    | X
-| <!-- Publisher-->| dash-overflow.net
-| <!-- Licence  -->| MIT
-| <!-- Source -->  | [https://github.com/rrousselGit/provider github] 
 |-
 |[https://pub.dev/packages/share_plus share_plus]
 | <!-- Android --> | X
