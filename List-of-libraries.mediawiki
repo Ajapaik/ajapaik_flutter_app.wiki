@@ -6,8 +6,8 @@
 ! Web
 ! Linux
 ! Win.
-! OS X
-! Sailfish
+! OSX
+! SF
 ! Publisher
 ! Licence
 ! Source
