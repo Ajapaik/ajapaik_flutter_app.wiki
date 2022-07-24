@@ -1,7 +1,7 @@
 @startuml
+floating note: Source code: https://github.com/Ajapaik/ajapaik_flutter_app/wiki/Ajapaik-flutter-app-diagram
 
-
-
+title Ajapaik Flutter App 24.7.2022
 start
 
 partition #lightGreen main.dart { 
@@ -20,7 +20,7 @@ split again
 end split
 
 }
-title Ajapaik Flutter App 24.7.2022
+
 
 
 
@@ -184,6 +184,7 @@ end split
 }
 repeat while (return to Photoview)
 
+detach
 
 
 
