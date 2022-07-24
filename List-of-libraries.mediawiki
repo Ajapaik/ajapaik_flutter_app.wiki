@@ -1,0 +1,200 @@
+{|
+|-
+! Library
+! Android
+! iOS
+! Web
+! Linux
+! Windows
+! OS X
+! Sailfish
+|-
+| app_links
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|cached_network_image
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|camera
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|cupertino_icons
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|flutter_inappwebview
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|flutter_map
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|flutter_secure_storage
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|flutter_staggered_grid_view
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|font_awesome_flutter
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|gallery_saver
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|geolocator
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|get
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|http
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|image_picker
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|latlong2
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|location
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|path_provider
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|provider
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|share_plus
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|shared_preferences
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|-
+|url_launcher
+| <!-- Android --> |
+| <!-- iOS -->     |
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+|}
