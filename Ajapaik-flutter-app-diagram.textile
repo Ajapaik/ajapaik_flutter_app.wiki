@@ -6,26 +6,23 @@ start
 
 partition #lightGreen main.dart { 
 :Main;
-split
 :InitDeeplinks;
-:Oauth login handler;
-detach
-split again
-:InitLocalization;
+:OAUTH login handler;
+:GetMaterialApp;
+split
+:localization;
 partition #lightblue localization.dart { 
-:localizaton;
+:load i18n translations;
 }
 detach
 split again
-:GetMaterialApp();
-
-partition #lightblue getxnavigation.dart { 
-getxnavigation
-}
-
+:Open default album;
 end split
 
 }
+title Ajapaik Flutter App 24.7.2022
+
+
 
 partition #lightGreen albumlist.dart { 
 label albumlist
@@ -44,7 +41,7 @@ partition #lightblue localfileselect.dart {
 
 :pick own photo from gallery;
 }
-:Camera;
+:camera;
 detach
 
 
@@ -54,13 +51,13 @@ partition #lightblue login.dart {
 }
 detach
 split again
-:toggle visibility;
+:toggle texts on/off;
 detach
 split again
 repeat :refresh;
 :pull-down-refresh;
-:search;
-:location update;
+:keyword filter;
+:location filter;
 :load geojson album;
 repeat while (selected item) is (none)
 end split
@@ -97,7 +94,7 @@ split again;
 
 split again;
 if (coordinates) then (yes) 
-if (toggle inline map) then (yes)
+if (show inline map?) then (yes)
 partition #lightblue map.dart { 
 :inline map;
 :onclick;
@@ -142,22 +139,47 @@ end split;
 end split;
 }
 
-repeat while (preview) is (take photo again)
+partition #lightGreen preview.dart { 
+:Preview;
+:Buttons/gestures;
+split
+:retake photo button;
+split again
+:save photo button;
+split again
+:return to photoview button;
+end split
+}
 
-repeat while (save photo) is (return to photoview) not (save photo) 
+repeat while (retake photo button) is (return to camera)
+
+repeat while (save photo button) is (return to photoview) not (save photo) 
+
+
+
 
 partition #lightGreen upload.dart { 
-:Upload;
+:Save photos;
 
 split
 :Gallery;
 split again
 :Share;
 split again
+:upload handlers;
+split
 :Wikimedia Commons;
 split again
 :Ajapaik;
 end split
+if (logged in) then (no)
+partition #lightblue login.dart { 
+:login;
+}
+endif
+:do background upload;
+end split
+
 }
 repeat while (return to Photoview)
 
