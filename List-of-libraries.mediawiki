@@ -7,7 +7,6 @@
 ! Linux
 ! Win.
 ! OSX
-! SF
 ! Publisher
 ! Licence
 ! Source
@@ -19,7 +18,6 @@
 | <!-- Linux -->    | 
 | <!-- Windows -->  | X
 | <!-- OS X -->     | X
-| <!-- Sailfish --> |
 | <!-- Publisher -->| openapi4j.org
 | <!-- Licence   -->| Apache-2.0 
 | <!-- Source -->   | 
@@ -31,7 +29,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    | X
-| <!-- Sailfish -->|
 | <!-- Publisher-->| baseflow.com
 | <!-- Licence  -->| MIT
 | <!-- Source -->  | 
@@ -43,7 +40,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> | [https://pub.dev/packages/camera_windows camera windows]
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| BSD-3-Clause
 | <!-- Source -->  | 
@@ -55,7 +51,6 @@
 | <!-- Linux -->   | X
 | <!-- Windows --> | X
 | <!-- OS X -->    | X
-| <!-- Sailfish -->|
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| MIT
 | <!-- Source -->  | 
@@ -67,7 +62,6 @@
 | <!-- Linux -->    |
 | <!-- Windows -->  |
 | <!-- OS X -->     |
-| <!-- Sailfish --> |
 | <!-- Publisher -->| inappwebview.dev
 | <!-- Licence   -->| Apache-2.0 license
 | <!-- Source -->   | [[https://github.com/pichillilorenzo/flutter_inappwebview github]
@@ -79,7 +73,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->   | 
@@ -91,7 +84,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->   | 
@@ -103,7 +95,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -115,7 +106,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -127,7 +117,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -139,7 +128,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -151,7 +139,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -163,7 +150,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -175,7 +161,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -187,7 +172,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -199,7 +183,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -211,7 +194,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -223,7 +205,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -235,7 +216,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -247,7 +227,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
@@ -259,7 +238,6 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
 | <!-- Source -->  | 
