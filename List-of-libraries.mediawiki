@@ -84,7 +84,7 @@
 | <!-- Linux -->   | X
 | <!-- Windows --> | X
 | <!-- OS X -->    | X
-| <!-- Publisher-->| unverified uploader
+| <!-- Publisher-->| unverified uploader (German Saprykin)
 | <!-- Licence  -->| BSD-3-Clause
 | <!-- Source -->  | [https://github.com/mogol/flutter_secure_storage github] 
 |-
@@ -117,7 +117,7 @@
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Publisher-->| unverified uploader
+| <!-- Publisher-->| unverified uploader (Carnegie Technologies)
 | <!-- Licence  -->| Apache-2.0
 | <!-- Source -->  | [https://github.com/CarnegieTechnologies/gallery_saver github]
 |-
@@ -172,7 +172,7 @@
 | <!-- Linux -->   | X
 | <!-- Windows --> | X
 | <!-- OS X -->    | X
-| <!-- Publisher-->| unverified uploader (Michael Mitterer?)
+| <!-- Publisher-->| unverified uploader (Michael Mitterer)
 | <!-- Licence  -->| Apache-2-0
 | <!-- Source -->  | [https://github.com/jifalops/dart-latlong github]
 |-
