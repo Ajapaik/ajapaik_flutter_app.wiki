@@ -10,61 +10,67 @@
 ! Sailfish
 ! Publisher
 ! Licence
+! Source code
 |-
-| app_links
-| <!-- Android -->  |
-| <!-- iOS -->      |
+| [https://pub.dev/packages/app_links app_links]
+| <!-- Android -->  | X
+| <!-- iOS -->      | X
+| <!-- Web -->      | X
+| <!-- Linux -->    | 
+| <!-- Windows -->  | X
+| <!-- OS X -->     | X
+| <!-- Sailfish --> |
+| <!-- Publisher -->| openapi4j.org
+| <!-- Licence   -->| Apache-2.0 
+| <!-- Source -->   | 
+|-
+|[https://pub.dev/packages/cached_network_image cached_network_image]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     |
+| <!-- Linux -->   |
+| <!-- Windows --> |
+| <!-- OS X -->    | X
+| <!-- Sailfish -->|
+| <!-- Publisher-->| baseflow.com
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | 
+|-
+|[https://pub.dev/packages/camera camera]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   |
+| <!-- Windows --> | [https://pub.dev/packages/camera_windows camera windows]
+| <!-- OS X -->    |
+| <!-- Sailfish -->|
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | 
+|-
+|[https://pub.dev/packages/cupertino_icons cupertino_icons]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Sailfish -->|
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | 
+|-
+|[https://pub.dev/packages/flutter_inappwebview flutter_inappwebview]
+| <!-- Android -->  | X
+| <!-- iOS -->      | X
 | <!-- Web -->      |
 | <!-- Linux -->    |
 | <!-- Windows -->  |
 | <!-- OS X -->     |
 | <!-- Sailfish --> |
-| <!-- Publisher -->|
-| <!-- Licence   -->|
-|-
-|cached_network_image
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Sailfish -->|
-| <!-- Publisher -->|
-| <!-- Licence   -->|
-|-
-|camera
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Sailfish -->|
-| <!-- Publisher -->|
-| <!-- Licence   -->|
-|-
-|cupertino_icons
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Sailfish -->|
-| <!-- Publisher -->|
-| <!-- Licence   -->|
-|-
-|flutter_inappwebview
-| <!-- Android -->  |
-| <!-- iOS -->      |
-| <!-- Web -->      |
-| <!-- Linux -->    |
-| <!-- Windows -->  |
-| <!-- OS X -->     |
-| <!-- Sailfish --> |
-| <!-- Publisher -->|
-| <!-- Licence   -->|
+| <!-- Publisher -->| inappwebview.dev
+| <!-- Licence   -->| Apache-2.0 license
+| <!-- Source -->   | [[https://github.com/pichillilorenzo/flutter_inappwebview github]
 |-
 |flutter_map
 | <!-- Android --> |
@@ -76,6 +82,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->   | 
 |-
 |flutter_secure_storage
 | <!-- Android --> |
@@ -87,6 +94,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->   | 
 |-
 |flutter_staggered_grid_view
 | <!-- Android --> |
@@ -98,6 +106,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |font_awesome_flutter
 | <!-- Android --> |
@@ -109,6 +118,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |gallery_saver
 | <!-- Android --> |
@@ -120,6 +130,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |geolocator
 | <!-- Android --> |
@@ -131,6 +142,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |get
 | <!-- Android --> |
@@ -142,6 +154,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |http
 | <!-- Android --> |
@@ -153,6 +166,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |image_picker
 | <!-- Android --> |
@@ -164,6 +178,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |latlong2
 | <!-- Android --> |
@@ -175,6 +190,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |location
 | <!-- Android --> |
@@ -186,6 +202,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |path_provider
 | <!-- Android --> |
@@ -197,6 +214,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |provider
 | <!-- Android --> |
@@ -208,6 +226,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |share_plus
 | <!-- Android --> |
@@ -219,6 +238,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |shared_preferences
 | <!-- Android --> |
@@ -230,6 +250,7 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |-
 |url_launcher
 | <!-- Android --> |
@@ -241,4 +262,5 @@
 | <!-- Sailfish -->|
 | <!-- Publisher-->|
 | <!-- Licence  -->|
+| <!-- Source -->  | 
 |}
