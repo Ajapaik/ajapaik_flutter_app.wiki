@@ -66,71 +66,71 @@
 | <!-- Licence   -->| Apache-2.0
 | <!-- Source -->   | [https://github.com/pichillilorenzo/flutter_inappwebview github]
 |-
-|flutter_map
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->   | 
+|[https://pub.dev/packages/flutter_map flutter_map]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| fleaflet.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/fleaflet/flutter_map github] 
 |-
-|flutter_secure_storage
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->   | 
+|[https://pub.dev/packages/flutter_secure_storage flutter_secure_storage] 
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| unverified uploader
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/mogol/flutter_secure_storage github] 
 |-
-|flutter_staggered_grid_view
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/flutter_staggered_grid_view flutter_staggered_grid_view]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| romainrastel.com
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/letsar/flutter_staggered_grid_view github]
 |-
-|font_awesome_flutter
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/font_awesome_flutter font_awesome_flutter]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| fluttercommunity.dev
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/fluttercommunity/font_awesome_flutter github]
 |-
-|gallery_saver
-| <!-- Android --> |
-| <!-- iOS -->     |
+|[https://pub.dev/packages/gallery_saver gallery_saver]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
 | <!-- Web -->     |
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- Publisher-->| unverified uploader
+| <!-- Licence  -->| Apache-2.0
+| <!-- Source -->  | [https://github.com/CarnegieTechnologies/gallery_saver github]
 |-
-|geolocator
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
+|[https://pub.dev/packages/geolocator geolocator]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
 | <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| baseflow.com
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/baseflow/flutter-geolocator/tree/main/geolocator github]
 |-
 |get
 | <!-- Android --> |
