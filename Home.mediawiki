@@ -6,6 +6,9 @@ plantuml.com examples
 * [[UML-test]] (UML source code)
 * [[UML-test2]] (Rendered image)
 
+Dependencies
+* List of libraries
+
 
 Ajapaik flutter app (workflow)
 * [[Ajapaik flutter app diagram]]
