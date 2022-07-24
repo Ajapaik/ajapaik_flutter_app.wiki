@@ -1,16 +1,16 @@
 {|
 |-
-! Library
-! Android
+! Name
+! And.
 ! iOS
 ! Web
 ! Linux
-! Windows
+! Win.
 ! OS X
 ! Sailfish
 ! Publisher
 ! Licence
-! Source code
+! Source
 |-
 | [https://pub.dev/packages/app_links app_links]
 | <!-- Android -->  | X
