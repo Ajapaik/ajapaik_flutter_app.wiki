@@ -8,15 +8,19 @@
 ! Windows
 ! OS X
 ! Sailfish
+! Publisher
+! Licence
 |-
 | app_links
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Sailfish -->|
+| <!-- Android -->  |
+| <!-- iOS -->      |
+| <!-- Web -->      |
+| <!-- Linux -->    |
+| <!-- Windows -->  |
+| <!-- OS X -->     |
+| <!-- Sailfish --> |
+| <!-- Publisher -->|
+| <!-- Licence   -->|
 |-
 |cached_network_image
 | <!-- Android --> |
@@ -26,6 +30,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher -->|
+| <!-- Licence   -->|
 |-
 |camera
 | <!-- Android --> |
@@ -35,6 +41,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher -->|
+| <!-- Licence   -->|
 |-
 |cupertino_icons
 | <!-- Android --> |
@@ -44,15 +52,19 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher -->|
+| <!-- Licence   -->|
 |-
 |flutter_inappwebview
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Sailfish -->|
+| <!-- Android -->  |
+| <!-- iOS -->      |
+| <!-- Web -->      |
+| <!-- Linux -->    |
+| <!-- Windows -->  |
+| <!-- OS X -->     |
+| <!-- Sailfish --> |
+| <!-- Publisher -->|
+| <!-- Licence   -->|
 |-
 |flutter_map
 | <!-- Android --> |
@@ -62,6 +74,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |flutter_secure_storage
 | <!-- Android --> |
@@ -71,6 +85,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |flutter_staggered_grid_view
 | <!-- Android --> |
@@ -80,6 +96,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |font_awesome_flutter
 | <!-- Android --> |
@@ -89,6 +107,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |gallery_saver
 | <!-- Android --> |
@@ -98,6 +118,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |geolocator
 | <!-- Android --> |
@@ -107,6 +129,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |get
 | <!-- Android --> |
@@ -116,6 +140,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |http
 | <!-- Android --> |
@@ -125,6 +151,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |image_picker
 | <!-- Android --> |
@@ -134,6 +162,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |latlong2
 | <!-- Android --> |
@@ -143,6 +173,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |location
 | <!-- Android --> |
@@ -152,6 +184,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |path_provider
 | <!-- Android --> |
@@ -161,6 +195,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |provider
 | <!-- Android --> |
@@ -170,6 +206,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |share_plus
 | <!-- Android --> |
@@ -179,6 +217,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |shared_preferences
 | <!-- Android --> |
@@ -188,6 +228,8 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |-
 |url_launcher
 | <!-- Android --> |
@@ -197,4 +239,6 @@
 | <!-- Windows --> |
 | <!-- OS X -->    |
 | <!-- Sailfish -->|
+| <!-- Publisher-->|
+| <!-- Licence  -->|
 |}
