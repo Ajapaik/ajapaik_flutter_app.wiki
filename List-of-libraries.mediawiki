@@ -20,7 +20,7 @@
 | <!-- OS X -->     | X
 | <!-- Publisher -->| openapi4j.org
 | <!-- Licence   -->| Apache-2.0 
-| <!-- Source -->   | 
+| <!-- Source -->   | [https://github.com/llfbandit/app_links github]
 |-
 |[https://pub.dev/packages/cached_network_image cached_network_image]
 | <!-- Android --> | X
@@ -31,7 +31,7 @@
 | <!-- OS X -->    | X
 | <!-- Publisher-->| baseflow.com
 | <!-- Licence  -->| MIT
-| <!-- Source -->  | 
+| <!-- Source -->  | [https://github.com/Baseflow/flutter_cached_network_image github]
 |-
 |[https://pub.dev/packages/camera camera]
 | <!-- Android --> | X
@@ -42,7 +42,7 @@
 | <!-- OS X -->    |
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| BSD-3-Clause
-| <!-- Source -->  | 
+| <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/camera/camera github]
 |-
 |[https://pub.dev/packages/cupertino_icons cupertino_icons]
 | <!-- Android --> | X
@@ -53,7 +53,7 @@
 | <!-- OS X -->    | X
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| MIT
-| <!-- Source -->  | 
+| <!-- Source -->  | [https://github.com/flutter/packages/tree/main/third_party/packages/cupertino_icons github]
 |-
 |[https://pub.dev/packages/flutter_inappwebview flutter_inappwebview]
 | <!-- Android -->  | X
@@ -187,7 +187,7 @@
 | <!-- Licence  -->| MIT
 | <!-- Source -->  | [https://github.com/Lyokone/flutterlocation github] 
 |-
-|path_provider
+|[https://pub.dev/packages/path_provider path_provider]
 | <!-- Android --> | X
 | <!-- iOS -->     | X
 | <!-- Web -->     |
@@ -198,7 +198,7 @@
 | <!-- Licence  -->| BSD-3-Clause
 | <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/path_provider/path_provider github]
 |-
-|provider
+|[https://pub.dev/packages/provider provider]
 | <!-- Android --> | X
 | <!-- iOS -->     | X
 | <!-- Web -->     | X
