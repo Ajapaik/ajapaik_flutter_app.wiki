@@ -54,11 +54,12 @@ split again
 :toggle texts on/off;
 detach
 split again
-repeat :refresh;
-:pull-down-refresh;
+repeat 
+backward:pull-down-refresh;
 :keyword filter;
 :location filter;
 :load geojson album;
+:show imagelist;
 repeat while (selected item) is (none)
 end split
 repeat while (selected item is) is (album) not (photo) 
