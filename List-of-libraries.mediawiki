@@ -63,7 +63,7 @@
 | <!-- Windows -->  |
 | <!-- OS X -->     |
 | <!-- Publisher -->| inappwebview.dev
-| <!-- Licence   -->| Apache-2.0 license
+| <!-- Licence   -->| Apache-2.0
 | <!-- Source -->   | [https://github.com/pichillilorenzo/flutter_inappwebview github]
 |-
 |flutter_map
