@@ -38,7 +38,7 @@
 | <!-- iOS -->     | X
 | <!-- Web -->     | X
 | <!-- Linux -->   |
-| <!-- Windows --> | [https://pub.dev/packages/camera_windows camera windows]
+| <!-- Windows --> | [https://pub.dev/packages/camera_windows *]
 | <!-- OS X -->    |
 | <!-- Publisher-->| flutter.dev
 | <!-- Licence  -->| BSD-3-Clause
