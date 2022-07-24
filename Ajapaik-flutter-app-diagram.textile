@@ -34,14 +34,14 @@ partition #lightblue projectlist.dart {
 
 :Projectlist;
 }
-:AlbumList;
+:return AlbumList;
 detach
 split again
 partition #lightblue localfileselect.dart { 
 
 :pick own photo from gallery;
 }
-:camera;
+:go to Camera;
 detach
 
 
