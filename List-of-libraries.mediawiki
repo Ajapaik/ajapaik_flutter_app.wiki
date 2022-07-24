@@ -132,113 +132,113 @@
 | <!-- Licence  -->| MIT
 | <!-- Source -->  | [https://github.com/baseflow/flutter-geolocator/tree/main/geolocator github]
 |-
-|get
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/get get]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| getx.site
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/jonataslaw/getx github]
 |-
-|http
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/http http]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| dart.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/dart-lang/http github]
 |-
-|image_picker
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
+|[https://pub.dev/packages/image_picker image_picker]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
 | <!-- Linux -->   |
 | <!-- Windows --> |
 | <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| Apache-2.0, BSD-3-Clause 
+| <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/image_picker/image_picker github]
 |-
-|latlong2
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/latlong2 latlong2]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| unverified uploader (Michael Mitterer?)
+| <!-- Licence  -->| Apache-2-0
+| <!-- Source -->  | [https://github.com/jifalops/dart-latlong github]
 |-
-|location
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
+|[https://pub.dev/packages/location location]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
 | <!-- Linux -->   |
 | <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- OS X -->    | X
+| <!-- Publisher-->| bernos.dev
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/Lyokone/flutterlocation github] 
 |-
 |path_provider
-| <!-- Android --> |
-| <!-- iOS -->     |
+| <!-- Android --> | X
+| <!-- iOS -->     | X
 | <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/path_provider/path_provider github]
 |-
 |provider
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| dash-overflow.net
+| <!-- Licence  -->| MIT
+| <!-- Source -->  | [https://github.com/rrousselGit/provider github] 
 |-
-|share_plus
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/share_plus share_plus]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| fluttercommunity.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/fluttercommunity/plus_plugins/tree/main/packages/ github]
 |-
-|shared_preferences
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/shared_preferences shared_preferences]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/shared_preferences/shared_preferences github]
 |-
-|url_launcher
-| <!-- Android --> |
-| <!-- iOS -->     |
-| <!-- Web -->     |
-| <!-- Linux -->   |
-| <!-- Windows --> |
-| <!-- OS X -->    |
-| <!-- Publisher-->|
-| <!-- Licence  -->|
-| <!-- Source -->  | 
+|[https://pub.dev/packages/url_launcher url_launcher]
+| <!-- Android --> | X
+| <!-- iOS -->     | X
+| <!-- Web -->     | X
+| <!-- Linux -->   | X
+| <!-- Windows --> | X
+| <!-- OS X -->    | X
+| <!-- Publisher-->| flutter.dev
+| <!-- Licence  -->| BSD-3-Clause
+| <!-- Source -->  | [https://github.com/flutter/plugins/tree/main/packages/url_launcher/url_launcher github]
 |}
