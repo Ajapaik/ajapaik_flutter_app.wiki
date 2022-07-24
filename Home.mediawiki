@@ -7,7 +7,7 @@ plantuml.com examples
 * [[UML-test2]] (Rendered image)
 
 Dependencies
-* List of libraries
+* [[List of libraries]]
 
 
 Ajapaik flutter app (workflow)
