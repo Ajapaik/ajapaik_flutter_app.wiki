@@ -29,3 +29,7 @@ Diskspace requirements
 6. ) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
 * Prefences -> Appearance & Behavior -> System settings -> Android SDK -> SDK tools -> Android SDK Command-line Tools (latest) 
+
+7. ) For running debug-code on iOS (iproxy error case)
+* cd flutter/bin/cache/artifacts/usbmuxd
+* sudo xattr -d com.apple.quarantine iproxy
