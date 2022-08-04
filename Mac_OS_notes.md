@@ -31,5 +31,6 @@ Diskspace requirements
 * Prefences -> Appearance & Behavior -> System settings -> Android SDK -> SDK tools -> Android SDK Command-line Tools (latest) 
 
 7. ) For running debug-code on iOS (iproxy error case)
+* https://stackoverflow.com/questions/71359062/iproxy-cannot-be-opened-because-the-developer-cannot-be-verified
 * cd flutter/bin/cache/artifacts/usbmuxd
 * sudo xattr -d com.apple.quarantine iproxy
