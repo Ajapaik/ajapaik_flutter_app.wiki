@@ -14,11 +14,12 @@ Diskspace requirements
 * https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
 
 3.) Flutter not found error: Add Flutter to path in .zshrc
-* export PATH=$PATH:/Users/zache/development/flutter/bin 
-
+```
+export PATH=$PATH:/Users/zache/development/flutter/bin 
+```
 4.) Cocoapods not found / cannot installed
-* Latest OS (requires Big Sur or later): sudo gem install cocoapods
-* Older version: (Some flutter projects won't work): sudo gem install cocoapods -v 1.8.4
+* Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
+* Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
 5.) Using Android support in macOS
 * Install latest JDK
@@ -32,5 +33,7 @@ Diskspace requirements
 
 7. ) For running debug-code on iOS (iproxy error case)
 * https://stackoverflow.com/questions/71359062/iproxy-cannot-be-opened-because-the-developer-cannot-be-verified
-* cd flutter/bin/cache/artifacts/usbmuxd
-* sudo xattr -d com.apple.quarantine iproxy
+```
+cd flutter/bin/cache/artifacts/usbmuxd
+sudo xattr -d com.apple.quarantine iproxy
+```
