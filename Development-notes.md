@@ -1,4 +1,4 @@
-== Notes for future development tasks ==
+# Notes for future development tasks 
 * support for OAuth (also working as web-app)
 * working in "standalone" -> don't expect authentication until required (uploads)
 * uploads delayed (deferred) such as until there is better connectivity after taking pictures
