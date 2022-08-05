@@ -11,7 +11,7 @@ For running test-application (debug mode) on iOS device.
 
 5) Code signing needs to be setup: select team (personal team) for single developer in Runner if it isn't selected automatically. (See Flutter.dev install instruction to select team). Bundle identifier should be something that isn't used in order to remove error (this is ambigous what the rules are).
 
-6) On iOS side, Privacy -> Local Network needs to be enabled so application can run (unsure why exactly it needs that permission)
+6) On iOS side, Settings -> Privacy -> Local Network needs to be enabled so application can run (unsure why exactly it needs that permission)
 
 7) After uploading the application to iOS, go to settings to set the signature "trusted": if you delete the application in between you need to allow it again. You can't allow signature before you have uploaded your code to the device.
 * Settings -> General -> VPN & Device Management
