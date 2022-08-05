@@ -19,4 +19,4 @@ For running test-application (debug mode) on iOS device.
 * stop and launch again from mac-side after setting to trusted
 
 8) Xcode can still complain about signing after setting it up. Builds in Xcode will just fail. Just use Android Studio to upload and debug.
-
+You need to keep Xcode running (just use a dummy project) so that the debug-bridge to iOS-device is up.
