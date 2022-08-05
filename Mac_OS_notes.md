@@ -11,7 +11,7 @@ Diskspace requirements
 
 2) Xcode & Android Studio
 * Easiest way to get Xcode is to download it with web browser from developer.apple.com
-* Unpacking XIP happens automatically, move it to /Applications (mv Xcode.app /Applications in zsh)
+* Unpacking XIP happens automatically, move it to /Applications (`mv Xcode.app /Applications` in zsh)
 * Android Studio can be downloaded from developer.android.com
 * double-clicking on .dmg file should show a GUI where you can drag&drop it to Applications to install it
 * Installing both in /Applications (not per-user ~/Applications) will help flutter doctor find them later
