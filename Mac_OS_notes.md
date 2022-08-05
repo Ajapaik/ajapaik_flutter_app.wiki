@@ -6,7 +6,7 @@ Diskspace requirements
 * 80GB iOS+Android dev support (Flutter+Xcode+Android Studio+Java)
 
 1.) prerequisites
-* Update to OS to Big Sur (or latest) cocopods won't work
+* Update to OS to Big Sur (or later), else cocopods won't work
 * Install Chrome
 * Install latest JDK (oracle.com)
 
