@@ -7,7 +7,7 @@ For running test-application (debug mode) on iOS device.
 
 3) developer-menu (last in settings) is only available when connected to MacOS device and Xcode is running
 
-4) iOS device should show up as "iPhone (mobile)" instead of simulator to be able to upload code to it, if it doesn't see [[Mac OS notes]] (usbdemux or iproxy permissions)
+4) iOS device should show up as "iPhone (mobile)" instead of simulator to be able to upload code to it, if it doesn't see [[Mac_OS_notes]] (usbdemux or iproxy permissions)
 
 5) Code signing needs to be setup: select team (personal team) for single developer in Runner if it isn't selected automatically. (See Flutter.dev install instruction to select team).
 
