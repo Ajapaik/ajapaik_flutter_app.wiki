@@ -16,6 +16,7 @@ For running test-application (debug mode) on iOS device.
 7) After uploading the application to iOS, go to settings to set the signature "trusted": if you delete the application in between you need to allow it again. You can't allow signature before you have uploaded your code to the device.
 * Settings -> General -> VPN & Device Management
 * set the application to trusted to be able to run and debug
+* stop and launch again from mac-side after setting to trusted
 
 8) Xcode can still complain about signing after setting it up. Just use Android Studio to upload and debug.
 
