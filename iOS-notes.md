@@ -1,5 +1,7 @@
 For running test-application (debug mode) on iOS device.
 
+0) you need Apple ID for both the iOS device and macOS device that you will also need to use to download Xcode.
+
 1) upgrade to newest iOS available
 
 2) disable face ID, passcode and lock screen (under brightness and display)
