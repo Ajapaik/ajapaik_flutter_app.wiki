@@ -5,6 +5,7 @@ For running test-application (debug mode) on iOS device.
 1) upgrade to newest iOS available
 * otherwise Xcode and the debug-bridge just doesn't show your iOS device if it has too old version
 * this of course isn't told you anywhere, it just doesn't work
+* debugging on older devices and iOS versions? maybe if you have older Xcode and macOS maybe?
 
 2) disable face ID, passcode and lock screen (under brightness and display)
 * prevent locking when waiting upload and application start
