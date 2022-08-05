@@ -12,3 +12,9 @@ Bonus features (for future consideration):
 * editing: crop and trim picture (cut to selected portion/size)
 * lighting, color correction
 * may use platform's own editor for passing between editor and app?
+
+## Unit testing
+Unit testing for the app.. 
+
+## UI automation
+Automation testing for the app.. 
