@@ -3,6 +3,8 @@ For running test-application (debug mode) on iOS device.
 0) you need Apple ID for both the iOS device and macOS device that you will also need to use to download Xcode.
 
 1) upgrade to newest iOS available
+* otherwise Xcode and the debug-bridge just doesn't show your iOS device if it has too old version
+* this of course isn't told you anywhere, it just doesn't work
 
 2) disable face ID, passcode and lock screen (under brightness and display)
 * prevent locking when waiting upload and application start
