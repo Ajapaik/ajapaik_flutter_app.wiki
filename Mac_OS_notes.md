@@ -9,29 +9,36 @@ Diskspace requirements
 * Update to OS to Big Sur (or latest) cocopods won't work
 * Install Chrome
 
-2.) Installing Flutter MacOS denies the execution of the programs from unknown sources. You need to allow them case by case from preferences
+2) Xcode & Android Studio
+* Easiest way to get Xcode is to download it with web browser from developer.apple.com
+* Unpacking XIP happens automatically, move it to /Applications (mv Xcode.app /Applications in zsh)
+* Android Studio can be downloaded from developer.android.com
+* double-clicking on .dmg file should show a GUI where you can drag&drop it to Applications to install it
+* Installing both in /Applications (not per-user ~/Applications) will help flutter doctor find them later
+
+3.) Installing Flutter MacOS denies the execution of the programs from unknown sources. You need to allow them case by case from preferences
 * Apple menu > System Preferences, click Security & Privacy, then click General.
 * https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
 
-3.) Flutter not found error: Add Flutter to path in .zshrc
+4.) Flutter not found error: Add Flutter to path in .zshrc
 ```
 export PATH=$PATH:/Users/zache/development/flutter/bin 
 ```
-4.) Cocoapods not found / cannot installed
+5.) Cocoapods not found / cannot installed
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
-5.) Using Android support in macOS
+6.) Using Android support in macOS
 * Install latest JDK
 * Install Android Studio
 * Install Flutter sdk
-** Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
+* Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 
-6.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
+7.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
 * Prefences -> Appearance & Behavior -> System settings -> Android SDK -> SDK tools -> Android SDK Command-line Tools (latest) 
 
-7.) For running debug-code on iOS (iproxy error case)
+8.) For running debug-code on iOS (iproxy error case)
 * https://stackoverflow.com/questions/71359062/iproxy-cannot-be-opened-because-the-developer-cannot-be-verified
 ```
 cd flutter/bin/cache/artifacts/usbmuxd
