@@ -8,6 +8,7 @@ Diskspace requirements
 1.) prerequisites
 * Update to OS to Big Sur (or latest) cocopods won't work
 * Install Chrome
+* Install latest JDK (oracle.com)
 
 2) Xcode & Android Studio
 * Easiest way to get Xcode is to download it with web browser from developer.apple.com
@@ -29,10 +30,9 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
 6.) Using Android support in macOS
-* Install latest JDK
-* Install Android Studio
-* Install Flutter sdk
+* Install Flutter sdk 
 * Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
+* run `flutter doctor` to see if there are problems (not installed in right location or similar)
 
 7.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
