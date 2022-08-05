@@ -1,0 +1,15 @@
+For running test-application (debug mode) on iOS device.
+
+1) upgrade to newest iOS available
+
+2) disable face ID, passcode and lock screen (under brightness and display)
+* prevent locking when waiting upload and application start
+
+3) developer-menu (last in settings) is only available when connected to MacOS device and Xcode is running
+
+4) iOS device should show up as "iPhone (mobile)" instead of simulator to be able to upload code to it, if it doesn't see [[Mac OS notes]] (usbdemux or iproxy permissions)
+
+5) Code signing needs to be setup: select team (personal team) for single developer in Runner if it isn't selected automatically. (See Flutter.dev install instruction to select team).
+
+6) After uploading the application to iOS, go to settings to set the signature "trusted": if you delete the application in between you need to allow it again. You can't allow signature before you have uploaded your code to the device.
+
