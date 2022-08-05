@@ -9,7 +9,7 @@ For running test-application (debug mode) on iOS device.
 
 4) iOS device should show up as "iPhone (mobile)" instead of simulator to be able to upload code to it, if it doesn't see [[Mac_OS_notes]] (usbdemux or iproxy permissions)
 
-5) Code signing needs to be setup: select team (personal team) for single developer in Runner if it isn't selected automatically. (See Flutter.dev install instruction to select team).
+5) Code signing needs to be setup: select team (personal team) for single developer in Runner if it isn't selected automatically. (See Flutter.dev install instruction to select team). Bundle identifier should be something that isn't used in order to remove error (this is ambigous what the rules are).
 
 6) After uploading the application to iOS, go to settings to set the signature "trusted": if you delete the application in between you need to allow it again. You can't allow signature before you have uploaded your code to the device.
 
