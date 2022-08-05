@@ -13,6 +13,9 @@ Bonus features (for future consideration):
 * lighting, color correction
 * may use platform's own editor for passing between editor and app?
 
+## Authentication handling
+TODO
+
 ## Unit testing
 Unit testing for the app.. 
 
