@@ -27,11 +27,11 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 * Install Flutter sdk
 ** Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 
-6. ) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
+6.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
 * Prefences -> Appearance & Behavior -> System settings -> Android SDK -> SDK tools -> Android SDK Command-line Tools (latest) 
 
-7. ) For running debug-code on iOS (iproxy error case)
+7.) For running debug-code on iOS (iproxy error case)
 * https://stackoverflow.com/questions/71359062/iproxy-cannot-be-opened-because-the-developer-cannot-be-verified
 ```
 cd flutter/bin/cache/artifacts/usbmuxd
