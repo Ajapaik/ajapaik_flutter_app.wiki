@@ -20,3 +20,8 @@ For running test-application (debug mode) on iOS device.
 
 8) Xcode can still complain about signing after setting it up. Builds in Xcode will just fail. Just use Android Studio to upload and debug.
 You need to keep Xcode running (just use a dummy project) so that the debug-bridge to iOS-device is up.
+
+To actually release signed code (app store) there are two things: 
+* you need paid account to release anything in app store (https://developer.apple.com/support/compare-memberships/)
+* you need to generate certificate that you will need to send to Apple (https://ioscodesigning.com/generating-code-signing-files/)
+
