@@ -31,15 +31,15 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 
 5b.) on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
 * ..except it doesn't solve the build..
-* it seems like only choice is to use homebrew-thingy to get arm-version of ruby installed to get it working: https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
-* also ruby is not supported properly in newer Macs anyway so you need homebrew version anyway: https://betterprogramming.pub/ruby-on-apple-silicon-m1-macs-fb159849b2f5
+* it seems like only choice is to use homebrew-thingy to get arm-version of ruby installed to get it working
+* ruby is not supported properly in newer Macs anyway so you need homebrew version anyway: https://betterprogramming.pub/ruby-on-apple-silicon-m1-macs-fb159849b2f5
 
 6.) installing homebrew
 * on ARM-based macs installing homebrew (brew.sh):
 https://stackoverflow.com/questions/20381128/installing-homebrew-on-macos
-* -> resume instructions to install homebrew version of ruby (above):
+* -> resume instructions to install homebrew version of ruby:
 https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
-* -> install cocoapods and ffi on homebrew version of ruby (not the apple-version)
+* -> install cocoapods and ffi on homebrew version of ruby (not the apple-version): https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 
 7.) Using Android support in macOS
 * Install Flutter sdk 
