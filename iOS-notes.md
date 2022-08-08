@@ -34,4 +34,5 @@ To actually release signed code (app store) there are two things:
 
 # push notifications
 * push notifications need paid developer account: disable this in xcode settings when using free developer account
+* go to project, signing and capabilites for this
 * unclear why this is wanted by some dependency
