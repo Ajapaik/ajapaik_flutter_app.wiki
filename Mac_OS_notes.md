@@ -28,6 +28,7 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 5.) Cocoapods not found / cannot installed
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
+* on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
 
 6.) Using Android support in macOS
 * Install Flutter sdk 
