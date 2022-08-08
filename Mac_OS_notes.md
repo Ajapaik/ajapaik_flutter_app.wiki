@@ -21,10 +21,14 @@ Diskspace requirements
 * Apple menu > System Preferences, click Security & Privacy, then click General.
 * https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
 
-4.) Flutter not found error: Add Flutter to path in .zshrc
+4.) Installing Flutter
+* Install Flutter sdk 
+* Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 ```
 export PATH=$PATH:/Users/zache/development/flutter/bin 
 ```
+* run `flutter doctor` to see if there are problems (not installed in right location or similar)
+
 5a.) Cocoapods not found / cannot installed
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
@@ -42,10 +46,6 @@ https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silic
 * -> install cocoapods and ffi on homebrew version of ruby (not the apple-version): https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 * `sudo gem install ethon ffi cocoapods`
 
-7.) Using Android support in macOS
-* Install Flutter sdk 
-* Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
-* run `flutter doctor` to see if there are problems (not installed in right location or similar)
 
 8.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
