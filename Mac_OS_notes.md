@@ -40,6 +40,7 @@ https://stackoverflow.com/questions/20381128/installing-homebrew-on-macos
 * -> resume instructions to install homebrew version of ruby:
 https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 * -> install cocoapods and ffi on homebrew version of ruby (not the apple-version): https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
+* `sudo gem install ethon ffi cocoapods`
 
 7.) Using Android support in macOS
 * Install Flutter sdk 
