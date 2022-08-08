@@ -31,3 +31,7 @@ To actually release signed code (app store) there are two things:
 * you need to generate certificate that you will need to send to Apple (https://ioscodesigning.com/generating-code-signing-files/)
 
 -> during development and testing you don't "need" signing and certificate but you need to re-add trust on the device if you happen to delete the build between testing for some reason -> if there is a way to disable the check that would be useful during development
+
+# push notifications
+* push notifications need paid developer account: disable this in xcode settings when using free developer account
+* unclear why this is wanted by some dependency
