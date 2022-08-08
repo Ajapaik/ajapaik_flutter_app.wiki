@@ -17,11 +17,7 @@ Diskspace requirements
 * double-clicking on .dmg file should show a GUI where you can drag&drop it to Applications to install it
 * Installing both in /Applications (not per-user ~/Applications) will help flutter doctor find them later
 
-3.) Installing Flutter MacOS denies the execution of the programs from unknown sources. You need to allow them case by case from preferences
-* Apple menu > System Preferences, click Security & Privacy, then click General.
-* https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
-
-4.) Installing Flutter
+3.) Installing Flutter
 * Install Flutter sdk 
 * Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 ```
@@ -29,12 +25,16 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 ```
 * run `flutter doctor` to see if there are problems (not installed in right location or similar)
 
+4.) Installing Flutter MacOS denies the execution of the programs from unknown sources. You need to allow them case by case from preferences
+* Apple menu > System Preferences, click Security & Privacy, then click General.
+* https://stackoverflow.com/questions/58387606/flutter-app-running-error-dart-can-not-be-opened-developer-can-not-be-verified
+
 5a.) Cocoapods not found / cannot installed
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
-5b.) on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
-* ..except it doesn't solve the build..
+5b.) on ARM-based Mac
+* using x86-version is supposed to work (`arch -x86_64 sudo gem install ffi`) ..except it doesn't solve the build..
 * it seems like only choice is to use homebrew-thingy to get arm-version of ruby installed to get it working
 * ruby is not supported properly in newer Macs anyway so you need homebrew version anyway: https://betterprogramming.pub/ruby-on-apple-silicon-m1-macs-fb159849b2f5
 
@@ -45,8 +45,8 @@ https://stackoverflow.com/questions/20381128/installing-homebrew-on-macos
 https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 * -> install cocoapods and ffi on homebrew version of ruby (not the apple-version): https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 
-* `sudo gem uninstall cocoapods`
-* `brew install cocoapods`
+* make sure you don't have wrong version of cocoapods or you get build failures: `sudo gem uninstall cocoapods`
+* install with homebrew: `brew install cocoapods`
 
 
 8.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
