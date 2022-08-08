@@ -25,27 +25,32 @@ Diskspace requirements
 ```
 export PATH=$PATH:/Users/zache/development/flutter/bin 
 ```
-5.) Cocoapods not found / cannot installed
+5a.) Cocoapods not found / cannot installed
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
-on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
+5b.) on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
 * ..except it doesn't solve the build..
 * it seems like only choice is to use homebrew-thingy to get arm-version of ruby installed to get it working: https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 * also ruby is not supported properly in newer Macs anyway so you need homebrew version anyway: https://betterprogramming.pub/ruby-on-apple-silicon-m1-macs-fb159849b2f5
-* -> follow instructions to install homebrew version of ruby (above), start with installing homebrew:
-https://stackoverflow.com/questions/20381128/installing-homebrew-on-macos
 
-6.) Using Android support in macOS
+6) installing homebrew
+* on ARM-based macs installing homebrew (brew.sh):
+https://stackoverflow.com/questions/20381128/installing-homebrew-on-macos
+* -> resume instructions to install homebrew version of ruby (above):
+https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
+* -> install cocoapods and ffi on homebrew version of ruby (not the apple-version)
+
+7.) Using Android support in macOS
 * Install Flutter sdk 
 * Add Flutter to PATH in .zshrc OR Android Studio doesn't find Dart SDK
 * run `flutter doctor` to see if there are problems (not installed in right location or similar)
 
-7.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
+8.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
 * Prefences -> Appearance & Behavior -> System settings -> Android SDK -> SDK tools -> Android SDK Command-line Tools (latest) 
 
-8.) For running debug-code on iOS (iproxy error case)
+9.) For running debug-code on iOS (iproxy error case)
 * https://stackoverflow.com/questions/71359062/iproxy-cannot-be-opened-because-the-developer-cannot-be-verified
 ```
 cd flutter/bin/cache/artifacts/usbmuxd
