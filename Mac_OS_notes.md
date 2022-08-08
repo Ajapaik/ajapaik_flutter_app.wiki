@@ -47,7 +47,7 @@ https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silic
 
 * make sure you don't have wrong version of cocoapods or you get build failures: `sudo gem uninstall cocoapods`
 * install with homebrew: `brew install cocoapods`
-
+* also install ffi same way (if not installed already): `brew install ffi`
 
 8.) Fix for error "Failed to install android-sdk: "java.lang.NoClassDefFoundError: javax/xml/bind/annotation/XmlSchema"
 * Enable Android SDK command-line tools from Android Studio 
