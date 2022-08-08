@@ -29,7 +29,7 @@ export PATH=$PATH:/Users/zache/development/flutter/bin
 * Latest OS (requires Big Sur or later): `sudo gem install cocoapods`
 * Older version: (Some flutter projects won't work): `sudo gem install cocoapods -v 1.8.4`
 
-* on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
+on ARM-based Mac: `arch -x86_64 sudo gem install ffi`
 * ..except it doesn't solve the build..
 * it seems like only choice is to use homebrew-thingy to get arm-version of ruby installed to get it working: https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silicon-m1
 
