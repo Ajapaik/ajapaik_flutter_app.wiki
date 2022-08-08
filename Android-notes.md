@@ -7,4 +7,6 @@
 
 2.) build and run
 * for debugging on device, enable developer menu and enable USB debugging (or debugging over WiFi in Android 11+)
- 
+
+# geolocator
+* geolocator_android requires Android SDK version 33
