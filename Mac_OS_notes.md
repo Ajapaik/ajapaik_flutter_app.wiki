@@ -57,3 +57,6 @@ https://stackoverflow.com/questions/64901180/how-to-run-cocoapods-on-apple-silic
 cd flutter/bin/cache/artifacts/usbmuxd
 sudo xattr -d com.apple.quarantine iproxy
 ```
+
+# Tips
+* build from command line to test that simple flutter build works: `flutter build <platform>` where <platform> is one of supported platforms (web, android, ios, macos, linux)
