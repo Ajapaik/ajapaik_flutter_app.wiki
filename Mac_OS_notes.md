@@ -62,3 +62,8 @@ sudo xattr -d com.apple.quarantine iproxy
 
 # Tips
 * build from command line to test that simple flutter build works: `flutter build <platform>` where `<platform>` is one of supported platforms (web, android, ios, macos, linux)
+
+# Apple login expired
+* Xcode sign in will expire and stop working at some point. People have had problems for it for years.
+* https://developer.apple.com/forums/thread/100020
+* https://developer.apple.com/forums/thread/656161
