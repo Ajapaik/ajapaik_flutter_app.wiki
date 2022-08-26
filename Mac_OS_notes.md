@@ -67,3 +67,4 @@ sudo xattr -d com.apple.quarantine iproxy
 * Xcode sign in will expire and stop working at some point. People have had problems with it for years.
 * https://developer.apple.com/forums/thread/100020
 * https://developer.apple.com/forums/thread/656161
+* Apple claims to fix it and it breaks again and again.. At that point you are locked out from making builds.
