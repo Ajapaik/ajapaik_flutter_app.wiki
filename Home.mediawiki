@@ -27,3 +27,4 @@ Ajapaik flutter app UI views
 ** Preview with comparison
 * Upload ("Save to")
 * Login/Logout
+* Share
