@@ -17,14 +17,14 @@ Ajapaik flutter app (workflow)
 * [[Ajapaik flutter app rendered diagram]]
 
 Ajapaik flutter app UI views
-* Nearest
-* Projects, Albumlist
-* Photoview (with small map)
-** Fullscreenview
-** Compare view (with recent pictures, carousel of pictures)
+* Albumlist ("Nearest", list of pictures)
+* Projectlist (list of albums)
+* Photoview (with small map hidden initially, button for camera and info-link)
+** Fullscreenview (photo in full size)
+** Compare view (old photo with recent pictures, carousel of pictures)
 ** Full map
-* Camera view
-** Preview with comparison
+* Camera view (display from camera, comparison overlay)
+** Preview with comparison (side by side)
 * Upload ("Save to")
 * Login/Logout
 * Share
