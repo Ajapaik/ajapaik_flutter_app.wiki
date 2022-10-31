@@ -15,3 +15,15 @@ Dependencies
 Ajapaik flutter app (workflow)
 * [[Ajapaik flutter app diagram]]
 * [[Ajapaik flutter app rendered diagram]]
+
+Ajapaik flutter app UI views
+* Nearest
+* Projects, Albumlist
+* Photoview (with small map)
+** Fullscreenview
+** Compare view (with recent pictures, carousel of pictures)
+** Full map
+* Camera view
+** Preview with comparison
+* Upload ("Save to")
+* Login/Logout
